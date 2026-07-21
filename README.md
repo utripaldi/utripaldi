@@ -17,12 +17,6 @@
 
 ---
 
-## 📊 Mis Estadísticas
-
-![Estadísticas](https://github-readme-stats-eight-theta.vercel.app/api?username=utripaldi&show_icons=true&theme=radical&hide_border=true&include_all_commits=true)
-
----
-
 ## 🚀 Tecnologías
 
 ### Lenguajes
@@ -30,6 +24,7 @@
 ![C](https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white)
 ![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
 ![C++](https://img.shields.io/badge/C%2B%2B-004482?style=for-the-badge&logo=c%2B%2B&logoColor=white)
+![Rust](https://img.shields.io/badge/Rust-FF4400?style=for-the-badge&logo=rust&logoColor=white)
 
 ### Web
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
